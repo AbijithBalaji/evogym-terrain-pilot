@@ -36,6 +36,8 @@ The average difference between two bodies went from about 20 cells in the random
 
 The two curves lie almost on top of each other. At generation 19, the last generation of the varied runs, the average was 8.6 for fixed and 8.7 for varied. Averaging fitness over two terrains did not slow down the collapse.
 
+My first diversity plot (figures/diversity.png) had the number of simulations on the x axis, and there the varied runs seemed to keep their diversity longer. That only happened because they get half as many generations for the same number of simulations. So the equal budget rule also gives the varied condition fewer rounds of selection. I'm not sure yet what the fairest way to set the budget is.
+
 ### Robots from flat ground don't transfer well
 ![Reward on each terrain](figures/unseen.png)
 
@@ -98,7 +100,6 @@ EvoGym 2.0 only has builds for Python 3.7 to 3.10, so use a 3.10 venv:
 py -3.10 -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-python check_setup.py
 run_all.bat
 ```
 
