@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+README 1.md
+.venv/

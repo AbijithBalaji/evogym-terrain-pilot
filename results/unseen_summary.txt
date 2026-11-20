@@ -1,0 +1,32 @@
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+
+Mean reward of the top 5 robots per run (reward ~ distance moved in 500 steps). Held out = never seen during evolution.
+
+run                                      Walker v0          UpStepper v0  ObstacleTraverser v1  ObstacleTraverser v0       BridgeWalker v0        DownStepper v0   held-out mean  % of flat
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+fixed_seed0                                  6.306                -1.630                 1.057                -1.445                 1.854                -0.478           0.247         4%
+fixed_seed1                                  6.423                 0.755                 0.727                 0.856                 2.045                 2.921           1.637        26%
+fixed_seed2                                  5.314                -1.136                 0.762                -1.103                -0.535                 2.810           0.483         9%
+varied_seed0                                 3.818                 1.375                 0.800                 1.549                 1.720                 1.714           1.446        39%
+varied_seed1                                 4.402                 1.380                 0.954                 0.880                 1.678                -0.339           0.793        18%
+varied_seed2                                 3.359                 1.370                 1.077                 1.474                 1.177                 1.350           1.269        38%
+
+Average over seeds:
+  fixed   (3 seeds): flat 6.014 | held-out mean 0.789 (per seed: 0.25, 1.64, 0.48) | 13% of flat
+  varied  (3 seeds): flat 3.859 | held-out mean 1.169 (per seed: 1.45, 0.79, 1.27) | 32% of flat
+
+Columns: Walker-v0 (train, fixed+varied), UpStepper-v0 (train, varied only), ObstacleTraverser-v1 (HELD OUT), ObstacleTraverser-v0 (HELD OUT), BridgeWalker-v0 (HELD OUT), DownStepper-v0 (HELD OUT)
