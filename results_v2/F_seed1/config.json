@@ -1,0 +1,20 @@
+{
+  "mode": "fixed",
+  "pop": 24,
+  "gens": 40,
+  "elite": 2,
+  "tournament": 3,
+  "p_cell": 0.1,
+  "sigma": 0.3,
+  "seed": 1,
+  "workers": 15,
+  "out": "results_v2\\F_seed1",
+  "train_envs": [
+    "Walker-v0"
+  ],
+  "generations_run": 40,
+  "period": 25,
+  "amp": 0.5,
+  "center": 1.1,
+  "max_steps": 500
+}

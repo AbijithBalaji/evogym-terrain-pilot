@@ -1,0 +1,44 @@
+{
+  "mode": "VIA",
+  "islands": 4,
+  "pop": 24,
+  "elite": 1,
+  "tournament": 3,
+  "migration_interval": 5,
+  "budget": 882,
+  "p_cell": 0.1,
+  "sigma": 0.3,
+  "seed": 3,
+  "workers": 15,
+  "out": null,
+  "island_size": 6,
+  "island_envs": [
+    [
+      "Walker-v0",
+      "UpStepper-v0"
+    ],
+    [
+      "Walker-v0",
+      "UpStepper-v0"
+    ],
+    [
+      "Walker-v0",
+      "UpStepper-v0"
+    ],
+    [
+      "Walker-v0",
+      "UpStepper-v0"
+    ]
+  ],
+  "train_envs": [
+    "UpStepper-v0",
+    "Walker-v0"
+  ],
+  "period": 25,
+  "amp": 0.5,
+  "center": 1.1,
+  "max_steps": 500,
+  "evaluations_used": 888,
+  "migrant_evaluations": 0,
+  "generations_run": 22
+}

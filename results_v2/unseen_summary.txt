@@ -1,0 +1,81 @@
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+SIMULATION UNSTABLE... TERMINATING
+Using Evolution Gym Simulator v2.2.5
+SIMULATION UNSTABLE... TERMINATING
+Using Evolution Gym Simulator v2.2.5
+SIMULATION UNSTABLE... TERMINATING
+Using Evolution Gym Simulator v2.2.5
+
+Mean reward of the top 5 robots per run (reward ~ distance moved in 500 steps). Held out = never seen during evolution.
+
+run                                      Walker v0          UpStepper v0  ObstacleTraverser v1  ObstacleTraverser v0       BridgeWalker v0        DownStepper v0   held-out mean  % of flat
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+FI_seed0                                     5.231                 1.168                 0.665                 1.270                 1.326                -0.551           0.677        13%
+FI_seed1                                     7.537                 1.544                 0.977                 1.483                 2.503                -0.781           1.046        14%
+FI_seed2                                     8.643                -1.051                 0.702                -0.291                 1.749                -0.612           0.387         4%
+FI_seed3                                     6.357                -1.428                 1.033                -0.766                 1.389                 1.231           0.722        11%
+FI_seed4                                    10.193                -1.271                 0.956                 1.774                 4.164                 3.550           2.611        26%
+FI_seed5                                     6.717                 1.358                 1.025                 1.531                 2.113                 1.738           1.602        24%
+FI_seed6                                     7.116                -1.590                 1.019                -1.533                 3.442                 2.556           1.371        19%
+FI_seed7                                     5.713                 1.364                 0.751                 1.459                 1.469                 3.695           1.843        32%
+FI_seed8                                     7.068                -1.697                 0.547                 0.590                 2.370                 4.848           2.089        30%
+FI_seed9                                     7.622                 0.951                 0.782                 1.405                 3.372                 4.306           2.466        32%
+F_seed0                                      6.306                -1.630                 1.057                -1.445                 1.854                -0.478           0.247         4%
+F_seed1                                      6.423                 0.755                 0.727                 0.856                 2.045                 2.921           1.637        26%
+F_seed2                                      5.314                -1.136                 0.762                -1.103                -0.535                 2.810           0.483         9%
+F_seed3                                      3.797                -1.144                 1.093                -0.183                 0.330                -0.614           0.157         5%
+F_seed4                                      6.364                 1.441                 0.522                 1.541                 1.632                -0.434           0.815        13%
+F_seed5                                      6.692                -0.609                 0.879                 0.156                 2.679                 1.137           1.213        18%
+F_seed6                                      6.798                 0.145                 0.853                -1.049                 2.219                -0.646           0.344         5%
+F_seed7                                      5.518                -1.556                 0.872                -1.011                 2.183                 3.553           1.399        25%
+F_seed8                                      4.574                -1.431                 1.249                -0.892                 1.205                -0.098           0.366         8%
+F_seed9                                      4.967                 1.300                 0.624                 1.389                 2.197                 2.768           1.745        35%
+VIA_seed0                                    4.605                 1.282                 0.812                 1.328                 1.163                 2.539           1.461        32%
+VIA_seed1                                    6.469                 1.613                 0.556                 1.036                 2.153                 3.261           1.751        27%
+VIA_seed2                                    6.475                 1.363                 0.662                 1.605                 2.368                -0.655           0.995        15%
+VIA_seed3                                    4.684                 1.373                 0.656                 1.471                 1.420                 2.884           1.608        34%
+VIA_seed4                                    5.383                 1.396                 0.982                 0.448                 1.379                -0.714           0.524        10%
+VIA_seed5                                    5.939                 1.340                 0.993                 0.784                 1.963                 3.419           1.790        30%
+VIA_seed6                                    5.282                 1.435                 1.000                 1.436                 2.219                 3.154           1.952        37%
+VIA_seed7                                    4.937                 1.388                -0.130                 1.518                 1.735                 2.686           1.452        29%
+VIA_seed8                                    3.876                 1.375                 1.074                -0.404                 2.238                 2.737           1.412        36%
+VIA_seed9                                    5.059                 1.338                -0.107                 1.683                 1.993                 0.632           1.050        21%
+VIN_seed0                                    4.435                 0.390                 0.994                 0.453                 1.857                -0.534           0.693        17%
+VIN_seed1                                    3.971                 1.363                 0.807                 1.483                 1.412                -0.724           0.744        19%
+VIN_seed2                                    5.194                 1.921                 0.984                 1.577                 2.345                 0.337           1.311        28%
+VIN_seed3                                    6.561                 1.504                 0.627                 0.941                 2.618                 2.717           1.726        29%
+VIN_seed4                                    4.310                 1.299                 0.892                 1.366                 1.834                 1.313           1.351        33%
+VIN_seed5                                    5.022                 1.337                 0.855                 1.427                 1.859                -0.674           0.867        17%
+VIN_seed6                                    5.231                 1.555                 0.955                 0.867                 2.476                 3.416           1.929        37%
+VIN_seed7                                    2.794                 1.425                 0.996                 1.506                 0.819                 0.773           1.024        39%
+VIN_seed8                                    4.613                 0.817                 0.839                 0.933                 1.191                 0.985           0.987        27%
+VIN_seed9                                    2.423                 1.367                 0.809                 1.434                 1.495                 1.686           1.356        56%
+V_seed0                                      3.818                 1.375                 0.800                 1.549                 1.720                 1.714           1.446        39%
+V_seed1                                      4.402                 1.380                 0.954                 0.880                 1.678                -0.339           0.793        18%
+V_seed2                                      3.359                 1.370                 1.077                 1.474                 1.177                 1.350           1.269        38%
+V_seed3                                      3.500                 2.256                 0.933                -0.196                 0.408                -0.842           0.076         2%
+V_seed4                                      5.959                 1.450                 0.431                 1.555                 1.853                -0.548           0.823        14%
+V_seed5                                      7.904                 1.289                -0.043                 1.428                 2.213                 0.291           0.972        12%
+V_seed6                                      4.786                 1.406                 0.749                 1.010                 2.214                 1.336           1.327        28%
+V_seed7                                      5.093                 1.386                 0.519                 1.455                 1.568                 2.786           1.582        32%
+V_seed8                                      3.606                 1.316                 0.779                 1.442                 1.151                 2.839           1.553        43%
+V_seed9                                      3.346                 1.540                 1.024                -0.358                 1.383                -0.879           0.292         9%
+
+Average over seeds:
+  FI      (10 seeds): flat 7.220 | held-out mean 1.481 (per seed: 0.68, 1.05, 0.39, 0.72, 2.61, 1.60, 1.37, 1.84, 2.09, 2.47) | 21% of flat
+  VIA     (10 seeds): flat 5.271 | held-out mean 1.399 (per seed: 1.46, 1.75, 0.99, 1.61, 0.52, 1.79, 1.95, 1.45, 1.41, 1.05) | 27% of flat
+  VIN     (10 seeds): flat 4.455 | held-out mean 1.199 (per seed: 0.69, 0.74, 1.31, 1.73, 1.35, 0.87, 1.93, 1.02, 0.99, 1.36) | 30% of flat
+  fixed   (10 seeds): flat 5.675 | held-out mean 0.841 (per seed: 0.25, 1.64, 0.48, 0.16, 0.82, 1.21, 0.34, 1.40, 0.37, 1.74) | 15% of flat
+  varied  (10 seeds): flat 4.577 | held-out mean 1.013 (per seed: 1.45, 0.79, 1.27, 0.08, 0.82, 0.97, 1.33, 1.58, 1.55, 0.29) | 23% of flat
+
+Columns: Walker-v0 (train, fixed+varied), UpStepper-v0 (train, varied only), ObstacleTraverser-v1 (HELD OUT), ObstacleTraverser-v0 (HELD OUT), BridgeWalker-v0 (HELD OUT), DownStepper-v0 (HELD OUT)

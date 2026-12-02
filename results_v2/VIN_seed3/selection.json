@@ -1,0 +1,4 @@
+{
+  "rule": "mean of Walker-v0 and UpStepper-v0 over the whole final population",
+  "selection_evaluations": 48
+}

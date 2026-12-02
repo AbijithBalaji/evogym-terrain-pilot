@@ -4,9 +4,16 @@ they never saw during evolution.
 
   python test_unseen.py results/fixed_seed0
   python test_unseen.py results/fixed_seed0 results/varied_seed0 --top 5
+  python test_unseen.py --root results_v2            (every run folder inside results_v2)
 
 Generates a unseen.csv inside each run folder and prints a summary table.
+
+How the top robots are chosen: by each run's own training fitness. For VIN runs, where
+islands evolved on different terrains, every robot of the final population is first
+re-scored on both training terrains (Walker-v0 and UpStepper-v0) and ranked by the mean.
+Those extra simulations are written to selection.json and are not part of the evolution budget.
 """
+import glob
 import argparse
 import csv
 import json
@@ -20,19 +27,37 @@ import evo
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("runs", nargs="+")
+    ap.add_argument("runs", nargs="*")
+    ap.add_argument("--root", default=None, help="test every run folder inside this folder")
+    ap.add_argument("--skip-existing", action="store_true", help="skip runs that already have unseen.csv")
     ap.add_argument("--top", type=int, default=5, help="how many of the best robots to test")
     ap.add_argument("--workers", type=int, default=max(1, cpu_count() - 1))
     args = ap.parse_args()
+    runs = list(args.runs)
+    if args.root:
+        runs += sorted(os.path.dirname(p) for p in glob.glob(os.path.join(args.root, "*", "final_population.npz")))
+    if not runs:
+        ap.error("give run folders or --root")
 
     test_envs = ["Walker-v0"] + [e for e in evo.TRAIN_VARIED if e != "Walker-v0"] + evo.HELD_OUT
     summary = []
     with Pool(args.workers) as pool:
-        for run in args.runs:
+        for run in runs:
+            if args.skip_existing and os.path.exists(os.path.join(run, "unseen.csv")):
+                continue
             data = np.load(os.path.join(run, "final_population.npz"))
             with open(os.path.join(run, "config.json")) as f:
                 cfg = json.load(f)
-            order = np.argsort(data["fitness"])[::-1][: args.top]
+            sel_fit = np.array(data["fitness"], dtype=float)
+            if cfg["mode"] == "VIN":
+                # islands were scored on different terrains, so re-score everyone on both
+                re_tasks = [(b, p, e) for b, p in zip(data["bodies"], data["phases"]) for e in evo.TRAIN_VARIED]
+                re = np.array(pool.map(evo.evaluate_task, re_tasks)).reshape(len(data["bodies"]), len(evo.TRAIN_VARIED))
+                sel_fit = re.mean(axis=1)
+                with open(os.path.join(run, "selection.json"), "w") as f:
+                    json.dump(dict(rule="mean of Walker-v0 and UpStepper-v0 over the whole final population",
+                                   selection_evaluations=len(re_tasks)), f, indent=2)
+            order = np.argsort(sel_fit)[::-1][: args.top]
             tasks = [(data["bodies"][i], data["phases"][i], e) for i in order for e in test_envs]
             scores = np.array(pool.map(evo.evaluate_task, tasks)).reshape(len(order), len(test_envs))
 
@@ -40,7 +65,7 @@ def main():
                 w = csv.writer(f)
                 w.writerow(["rank", "train_fitness"] + test_envs)
                 for rank, (i, s) in enumerate(zip(order, scores)):
-                    w.writerow([rank, round(float(data["fitness"][i]), 4)] + [round(float(x), 4) for x in s])
+                    w.writerow([rank, round(float(sel_fit[i]), 4)] + [round(float(x), 4) for x in s])
 
             held = [test_envs.index(e) for e in evo.HELD_OUT]
             flat = scores[:, 0]

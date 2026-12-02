@@ -1,0 +1,36 @@
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+SIMULATION UNSTABLE... TERMINATING
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+Using Evolution Gym Simulator v2.2.5
+
+Mean reward of the top 5 robots per run (reward ~ distance moved in 500 steps). Held out = never seen during evolution.
+
+run                                      Walker v0          UpStepper v0  ObstacleTraverser v1  ObstacleTraverser v0       BridgeWalker v0        DownStepper v0   held-out mean  % of flat
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+FIiso_seed0                                  4.970                 0.067                 0.761                 0.117                 1.959                -0.208           0.657        14%
+FIiso_seed1                                  7.148                 0.196                 0.940                 1.059                 2.950                 0.387           1.334        19%
+FIiso_seed2                                  5.431                -0.583                 0.406                 0.954                 1.876                 2.995           1.558        30%
+FIiso_seed3                                  6.244                 1.398                 0.863                 1.529                 2.606                 0.116           1.278        21%
+FIiso_seed4                                  6.146                 0.754                 1.041                 0.892                 2.378                -0.331           0.995        17%
+FIiso_seed5                                  7.484                 0.676                 0.860                 1.737                 2.825                 3.770           2.298        30%
+FIiso_seed6                                  6.322                -0.332                 0.936                 0.300                 2.218                -0.527           0.732        12%
+FIiso_seed7                                  6.032                -1.008                 0.709                -0.287                 1.132                 0.886           0.610        10%
+FIiso_seed8                                  5.155                -0.541                 0.964                 0.812                 1.929                 1.481           1.296        26%
+FIiso_seed9                                  5.721                 1.387                 0.710                 1.479                 2.275                 2.181           1.661        29%
+
+Average over seeds:
+  FIiso   (10 seeds): flat 6.065 | held-out mean 1.242 (per seed: 0.66, 1.33, 1.56, 1.28, 1.00, 2.30, 0.73, 0.61, 1.30, 1.66) | 21% of flat
+
+Columns: Walker-v0 (train, fixed+varied), UpStepper-v0 (train, varied only), ObstacleTraverser-v1 (HELD OUT), ObstacleTraverser-v0 (HELD OUT), BridgeWalker-v0 (HELD OUT), DownStepper-v0 (HELD OUT)
