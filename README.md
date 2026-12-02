@@ -41,6 +41,8 @@ Two conditions, 3 seeds each: robots evolved on flat ground only (Walker-v0), or
 
 The average difference between two bodies went from about 20 cells in the random starting population to about 8 within 10 to 15 generations (13.5 to about 5 with the Tanaka & Aranha distance). The flat and varied curves lay almost on top of each other.
 
+My first diversity plot (figures/diversity.png) had the number of simulations on the x axis, and there the varied runs seemed to keep their diversity longer. That only happened because they get half as many generations for the same number of simulations. So the equal budget rule also gives the varied condition fewer rounds of selection. I'm not sure yet what the fairest way to set the budget is.
+
 ![Reward on each terrain](figures/unseen.png)
 
 | Terrain | flat | varied |
