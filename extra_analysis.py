@@ -94,6 +94,8 @@ def main():
     z = stats.norm.ppf(0.975) + stats.norm.ppf(0.8)
     for a in [0.64, 0.67, 0.71, 0.75]:
         print(f"   A12 = {a}: about {int(np.ceil(z ** 2 / (3 * (a - 0.5) ** 2) / 2))} seeds")
+    n = 10
+    print(f"   with {n} seeds per condition, the smallest reliably detectable A12 is about {0.5 + np.sqrt(z ** 2 / (6 * n)):.2f}")
 
 
 if __name__ == "__main__":

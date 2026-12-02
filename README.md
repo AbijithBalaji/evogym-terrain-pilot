@@ -6,7 +6,7 @@ This is a small pilot for my proposed master's research. It evolves the body and
 What I found so far:
 
 - Training on varied terrain (flat ground and stairs) helped on unseen terrain in the expected direction, but the effect was small and not significant with 10 seeds.
-- Splitting the population into islands that swap their best robot every 5 generations lowered diversity instead of raising it.
+- Splitting the population into islands that swap their best robot every 5 generations tended to lower diversity instead of raising it.
 - Giving each island its own terrain kept much more diversity, but islands with no migration at all kept even more, so most of that diversity came from isolation.
 - More diversity did not mean better robots on unseen terrain. Runs that ended more diverse did slightly worse.
 
@@ -14,7 +14,7 @@ What I found so far:
 
 My proposed research asks whether varying the terrain during evolution keeps a population of co-evolving soft robots diverse, and whether it produces robots that still work on terrain they never saw. The longer-term motivation is disaster response: inside a collapsed building the ground can't be known in advance, so a design that only works on the surface it evolved on can't be trusted.
 
-Two problems motivate the proposal. The first is diversity collapse: when body and controller evolve together, the population quickly settles on a few body plans. The second is specialisation: robots evolved on one terrain, usually flat ground, do worse elsewhere. Tanaka & Aranha (2022) saw something like this in EvoGym: because the ObstacleTraverser terrain was the same in every run, evolved agents learned to jump to the same landing spots each time.
+Two problems motivate the proposal. The first is diversity collapse: when body and controller evolve together, the population quickly settles on a few body plans. The second is specialisation: robots evolved on one terrain, usually flat ground, do worse elsewhere. Tanaka & Aranha (2022) saw something like this in EvoGym: on ObstacleTraverser-v1, evolved agents jumped over most of the uneven ground, and the authors note they could exploit the terrain because it was the same in every run.
 
 ## Setup
 
@@ -110,7 +110,7 @@ The pre-registered comparisons:
 |---|---|---|---|---|---|
 | C1 | Varied terrain generalises better (V vs F, held-out) | 1.12 vs 0.65 | 0.57 | 1.00 | Same direction, small, not significant |
 | C2 | Averaging terrains does not raise diversity (V vs F) | 5.27 vs 4.94 | 0.62 | 1.00 | Consistent: no clear difference |
-| C3 | Islands raise diversity (FI vs F) | 4.03 vs 4.94 | 0.19 | 0.085 | The opposite: islands with migration were less diverse |
+| C3 | Islands raise diversity (FI vs F) | 4.03 vs 4.94 | 0.19 | 0.085 | Opposite direction: a large effect, but not significant after correction |
 | C4 | Terrain niches raise diversity beyond islands (VIN vs FI) | 9.17 vs 4.03 | 0.97 | 0.002 | Supported |
 | C5 | Terrain niches generalise at least as well (VIN vs V, held-out) | 1.17 vs 1.12 | 0.58 | 1.00 | Consistent |
 
@@ -127,7 +127,7 @@ These were decided after seeing the results, so they are exploratory. They come 
 - One or two terrains drive the differences. F's low held-out score comes mostly from ObstacleTraverser-v0 (median -0.54, against 0.92 to 1.44 for every other condition). On DownStepper-v0, FI (2.15) and VIA (2.71) are far ahead of the rest (0.52 to 0.88).
 - Picking a different robot for each terrain from the top 5 gained only 0.09 to 0.26 over the best single robot, with no difference between conditions (Kruskal-Wallis p = 0.42). This is a weak test, because the top 5 are usually near-copies of each other.
 - Held-out score was a median 23% of flat score (best run 56%).
-- With 10 seeds only large effects (A12 around 0.75) can be detected. A medium effect of A12 = 0.67 would need about 46 seeds per condition.
+- With 10 seeds per condition, only very large effects (A12 of about 0.86 or more) can be detected reliably. A12 = 0.71, the usual threshold for a large effect, would need about 30 seeds per condition, and a medium effect (0.64) about 67.
 
 ## Next steps
 
